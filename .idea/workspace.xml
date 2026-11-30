@@ -25,23 +25,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0050833860158657" />
-      <entry key="MS500" value="1.388392062071224" />
-      <entry key="S2" value="3.8313711974966393" />
-      <entry key="S5" value="9.073158823826873" />
-      <entry key="S10" value="14.641859777503957" />
-      <entry key="S30" value="22.446042589568123" />
-      <entry key="S60" value="26.108714906972057" />
-      <entry key="M2" value="31.628760512898616" />
-      <entry key="M5" value="42.237962574045355" />
-      <entry key="M10" value="49.10213324469851" />
-      <entry key="M15" value="52.00520653445773" />
-      <entry key="M30" value="55.28722788374447" />
-      <entry key="H1" value="57.08626528987034" />
-      <entry key="H2" value="58.02833231139844" />
-      <entry key="H4" value="58.51040653234303" />
-      <entry key="D1" value="58.91787378692478" />
-      <entry key="W1" value="58.98825470287954" />
+      <entry key="MS100" value="1.0052626422104534" />
+      <entry key="MS500" value="1.4214789874148146" />
+      <entry key="S2" value="3.9149299608582933" />
+      <entry key="S5" value="8.59667565996434" />
+      <entry key="S10" value="15.946912090021437" />
+      <entry key="S30" value="31.91449078533353" />
+      <entry key="S60" value="40.449053203221794" />
+      <entry key="M2" value="48.99748758560169" />
+      <entry key="M5" value="61.847228210050055" />
+      <entry key="M10" value="69.73704644582409" />
+      <entry key="M15" value="73.04746455340535" />
+      <entry key="M30" value="76.78142732050047" />
+      <entry key="H1" value="78.82598702796497" />
+      <entry key="H2" value="79.8962616010813" />
+      <entry key="H4" value="80.44387697233718" />
+      <entry key="D1" value="80.90671590702986" />
+      <entry key="W1" value="80.98665900213759" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -63,23 +63,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.08572278324729313" />
-      <entry key="MS500" value="0.8376987419690288" />
-      <entry key="S2" value="3.523747307288331" />
-      <entry key="S5" value="8.897612609599468" />
-      <entry key="S10" value="14.536395033557115" />
-      <entry key="S30" value="22.404144810131985" />
-      <entry key="S60" value="26.085874053149624" />
-      <entry key="M2" value="31.61514361135509" />
-      <entry key="M5" value="42.2306268414742" />
-      <entry key="M10" value="49.09784414070134" />
-      <entry key="M15" value="52.00217161903193" />
-      <entry key="M30" value="55.285611168745596" />
-      <entry key="H1" value="57.0854297243009" />
-      <entry key="H2" value="58.0279074047407" />
-      <entry key="H4" value="58.510192256313495" />
-      <entry key="D1" value="58.917837817486294" />
-      <entry key="W1" value="58.98824955805257" />
+      <entry key="MS100" value="0.10153297517930768" />
+      <entry key="MS500" value="0.7680547507038926" />
+      <entry key="S2" value="3.5152249787159775" />
+      <entry key="S5" value="8.362130257359695" />
+      <entry key="S10" value="15.780089653463753" />
+      <entry key="S30" value="31.828083650641172" />
+      <entry key="S60" value="40.39843796659731" />
+      <entry key="M2" value="48.96840483825026" />
+      <entry key="M5" value="61.83326041768932" />
+      <entry key="M10" value="69.72934204608629" />
+      <entry key="M15" value="73.04212674633203" />
+      <entry key="M30" value="76.77864479203507" />
+      <entry key="H1" value="78.82456466700008" />
+      <entry key="H2" value="79.89554228323539" />
+      <entry key="H4" value="80.44351523188857" />
+      <entry key="D1" value="80.90665532376362" />
+      <entry key="W1" value="80.9866503401512" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -93,26 +93,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/prema/OneDrive/Desktop/JAVAPROJECT/DSA/DSA/src/Main.java",
-    "settings.editor.selected.configurable": "project.propVCSSupport.Mappings"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/prema/OneDrive/Desktop/JAVAPROJECT/DSA/DSA/src/Main.java&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.Mappings&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

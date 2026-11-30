@@ -6,33 +6,36 @@ class CountNodes {
             return 0;
         }
 
-        int leftHeight = getLeftHeight(root);
-        int rightHeight = getRightHeight(root);
+        int left = leftHeight(root);
+        int right = rightHeight(root);
 
-        if (leftHeight == rightHeight) {
-            return (1 << leftHeight) - 1;
+        // Perfect binary tree
+        if (left == right) {
+            return (1 << left) - 1;
         }
 
-        return 1 + countNodes(root.left) + countNodes(root.right);
+        // Count recursively
+        return 1 + countNodes(root.left)
+                 + countNodes(root.right);
     }
 
-    private int getLeftHeight(TreeNode node) {
+    private int leftHeight(TreeNode root) {
         int height = 0;
 
-        while (node != null) {
+        while (root != null) {
             height++;
-            node = node.left;
+            root = root.left;
         }
 
         return height;
     }
 
-    private int getRightHeight(TreeNode node) {
+    private int rightHeight(TreeNode root) {
         int height = 0;
 
-        while (node != null) {
+        while (root != null) {
             height++;
-            node = node.right;
+            root = root.right;
         }
 
         return height;
