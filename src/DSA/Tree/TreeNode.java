@@ -1,26 +1,19 @@
 package DSA.Tree;
 
-class TreeNode {
+class Treenode {
+    public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
 
-    public TreeNode sortedArrayToBST(int[] nums) {
-        return buildTree(nums, 0, nums.length - 1);
-    }
-
-    private TreeNode buildTree(int[] nums, int left, int right) {
-        if (left > right) {
+        if (root == null) {
             return null;
         }
+        if (p.val < root.val && q.val < root.val) {
+            return lowestCommonAncestor(root.left, p, q);
+        }
 
-        // Choose the middle element as the root
-        int mid = left + (right - left) / 2;
-
-        TreeNode root = new TreeNode(nums[mid]);
-
-        // Build the left and right subtrees
-        root.left = buildTree(nums, left, mid - 1);
-        root.right = buildTree(nums, mid + 1, right);
+        if (p.val > root.val && q.val > root.val) {
+            return lowestCommonAncestor(root.right, p, q);
+        }
 
         return root;
-
     }
 }
