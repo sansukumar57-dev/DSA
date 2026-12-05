@@ -1,23 +1,30 @@
 package DSA.Tree;
 
-import java.util.*;
-
 class KthSmallest {
+
+    int count = 0;
+    int result = 0;
+
     public int kthSmallest(TreeNode root, int k) {
-        List<Integer> list = new ArrayList<>();
-
-        inorder(root, list);
-
-        return list.get(k - 1);
+        inorder(root, k);
+        return result;
     }
 
-    void inorder(TreeNode root, List<Integer> list) {
+    private void inorder(TreeNode root, int k) {
+
         if (root == null) {
             return;
         }
 
-        inorder(root.left, list);
-        list.add(root.val);
-        inorder(root.right, list);
+        inorder(root.left, k);
+
+        count++;
+
+        if (count == k) {
+            result = root.val;
+            return;
+        }
+
+        inorder(root.right, k);
     }
 }
