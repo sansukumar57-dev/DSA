@@ -1,6 +1,8 @@
 package DSA.LinkedList;
 
 public class ListNode {
+    public ListNode next;
+
     public boolean hasCycle(ListNode head) {
         ListNode slow=head;
         ListNode fast=head;
